@@ -3,13 +3,15 @@ import sys
 input = sys.stdin.readline
 def solve():
     x,n = map(int, input().split())
-    if n & 1 == 1:
-        # odd 
+    # x : number x,-x,x,-x
+    # n :itertion 
+    if(n&1==1):
         return x
-    elif n & 1 == 0:
-        # even 
-        return 0
-    
+    elif(n&1==0):
+        return 0        
+        
+        
+ 
  
 def main():
     
