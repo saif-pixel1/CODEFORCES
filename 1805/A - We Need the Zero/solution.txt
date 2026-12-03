@@ -1,0 +1,29 @@
+import sys
+ 
+input = sys.stdin.readline
+ 
+def solve():
+    n = int(input())
+    a = list(map(int, input().split()))
+    s = a[0]
+    l = 0
+    while l<n-1:
+        s = s ^ a[l+1]
+        l += 1
+    if n & 1 == 0:
+        #even
+        if s != 0:
+            return -1
+        return s
+            
+    else:
+        return s
+        
+        
+def main():
+    t = int(input())
+    for _ in range(t):
+        print(solve())
+ 
+if __name__ == "__main__":
+    main()
