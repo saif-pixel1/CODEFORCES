@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 42 | 22 |
+| 43 | 22 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (6)
+- [Uncategorized](#uncategorized) (7)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (9)
@@ -52,6 +52,7 @@
 | 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.txt) |
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.txt) |
 | 2284B | [Introduction to the Niche Internet](https://codeforces.com/contest/2284/problem/B) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2284/B%20-%20Introduction%20to%20the%20Niche%20Internet/solution.txt) |
+| 2286A | [Minutes Before the New Year](https://codeforces.com/contest/2286/problem/A) | Unrated | [Kotlin 1.7](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2286/A%20-%20Minutes%20Before%20the%20New%20Year/solution.txt) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2290/A%20-%20Three%20Piles/solution.txt) |
 
 ### binary search
