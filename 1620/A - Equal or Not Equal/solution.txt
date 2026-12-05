@@ -2,19 +2,22 @@ import sys
  
 input = sys.stdin.readline
 def solve():
-    s = str(input().strip())
-    c = 0 ; l = 0
+    s = input().strip()
+    c = 0
+    l = 0
     while l<len(s):
         if s[l] == "N":
-            c+=1
-        l+=1
-    return "NO" if c ==1 else "YES"
+            c += 1
+        l += 1
+    if c == 1:
+        return "NO"
+    else:
+        return "YES"
  
 def main():
  
     t = int(input())
     for _ in range(t):
         print(solve())
- 
 if __name__ == "__main__":
     main()
