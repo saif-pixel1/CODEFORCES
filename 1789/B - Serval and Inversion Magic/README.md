@@ -1,0 +1,27 @@
+<h2><a href="https://codeforces.com/contest/1789/problem/B" target="_blank" rel="noopener noreferrer">1789B — Serval and Inversion Magic</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 800 |
+| **Language** | PyPy 3-64 |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 1789B](https://codeforces.com/contest/1789/problem/B) |
+
+## Topics
+`brute force` `implementation` `strings` `two pointers`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">B. Serval and Inversion Magic</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Serval has a string $$$s$$$ that only consists of <span class="tex-font-style-tt">0</span> and <span class="tex-font-style-tt">1</span> of length $$$n$$$. The $$$i$$$-th character of $$$s$$$ is denoted as $$$s_i$$$, where $$$1\leq i\leq n$$$.</p><p>Serval can perform the following operation called Inversion Magic on the string $$$s$$$:</p><ul> <li> Choose an segment $$$[l, r]$$$ ($$$1\leq l\leq r\leq n$$$). For $$$l\leq i\leq r$$$, change $$$s_i$$$ into <span class="tex-font-style-tt">1</span> if $$$s_i$$$ is <span class="tex-font-style-tt">0</span>, and change $$$s_i$$$ into <span class="tex-font-style-tt">0</span> if $$$s_i$$$ is <span class="tex-font-style-tt">1</span>. </li></ul><p>For example, let $$$s$$$ be <span class="tex-font-style-tt">010100</span> and the segment $$$[2,5]$$$ is chosen. The string $$$s$$$ will be <span class="tex-font-style-tt">001010</span> after performing the Inversion Magic.</p><p>Serval wants to make $$$s$$$ a palindrome after performing Inversion Magic <span class="tex-font-style-bf">exactly once</span>. Help him to determine whether it is possible.</p><p>A string is a palindrome iff it reads the same backwards as forwards. For example, <span class="tex-font-style-tt">010010</span> is a palindrome but <span class="tex-font-style-tt">10111</span> is not.</p></div><div class="input-specification"><div class="section-title">Input</div><p>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1\leq t\leq 10^4$$$). The description of the test cases follows.</p><p>The first line of each test case contains a single integer $$$n$$$ ($$$2\leq n\leq 10^5$$$) — the length of string $$$s$$$.</p><p>The second line of each test case contains a binary string $$$s$$$ of length $$$n$$$. Only characters <span class="tex-font-style-tt">0</span> and <span class="tex-font-style-tt">1</span> can appear in $$$s$$$.</p><p>It's guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$2\cdot 10^5$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, print <span class="tex-font-style-tt">Yes</span> if $$$s$$$ can be a palindrome after performing Inversion Magic exactly once, and print <span class="tex-font-style-tt">No</span> if not.</p><p>You can output <span class="tex-font-style-tt">Yes</span> and <span class="tex-font-style-tt">No</span> in any case (for example, strings <span class="tex-font-style-tt">yEs</span>, <span class="tex-font-style-tt">yes</span>, <span class="tex-font-style-tt">Yes</span> and <span class="tex-font-style-tt">YES</span> will be recognized as a positive response).</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0017343394466954487" id="id00478277662240169" class="input-output-copier">Copy</div></div><pre data-content="3
+4
+1001
+5
+10010
+7
+0111011
+" id="id0017343394466954487"><div class="test-example-line test-example-line-even test-example-line-0">3</div><div class="test-example-line test-example-line-odd test-example-line-1">4</div><div class="test-example-line test-example-line-odd test-example-line-1">1001</div><div class="test-example-line test-example-line-even test-example-line-2">5</div><div class="test-example-line test-example-line-even test-example-line-2">10010</div><div class="test-example-line test-example-line-odd test-example-line-3">7</div><div class="test-example-line test-example-line-odd test-example-line-3">0111011</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id009256887376608888" id="id007720952401733837" class="input-output-copier">Copy</div></div><pre id="id009256887376608888">Yes
+Yes
+No
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first test case, Serval can perform Inversion Magic on the segment $$$[1,4]$$$. The string $$$s$$$ will be <span class="tex-font-style-tt">0110</span> after the magic.</p><p>In the second test case, Serval can perform Inversion Magic on the segment $$$[1,3]$$$. The string $$$s$$$ will be <span class="tex-font-style-tt">01110</span> after the magic.</p><p>In the third test case, Serval can't make $$$s$$$ a palindrome by performing Inversion Magic exactly once.</p></div>
