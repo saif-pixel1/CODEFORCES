@@ -1,0 +1,29 @@
+import sys
+ 
+input = sys.stdin.readline
+def solve():
+    n= int(input())
+    s = input().strip()
+    l = 0 ; r = n-1
+    while l<r and s[l] == s[r]:
+        l += 1
+        r -= 1
+    while l<r and s[r] != s[l]:
+        l += 1
+        r -= 1
+    while l<r:
+        if s[l] != s[r]:
+            return "NO"
+ 
+        l += 1
+        r -= 1
+    return "yes"
+ 
+def main():
+ 
+    t = int(input())
+    for _ in range(t):
+        print(solve())
+ 
+if __name__ == "__main__":
+    main()
