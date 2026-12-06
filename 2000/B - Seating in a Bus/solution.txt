@@ -2,25 +2,29 @@ import sys
  
 input = sys.stdin.readline
  
-def main():
+def solve():
+    n = int(input())
+    arr = list(map(int, input().split()))
  
+    lm = arr[0]
+    rm = arr[0]
+ 
+    l = 1
+    while l < n:
+        if arr[l] == rm + 1:
+            rm = arr[l]
+        elif arr[l] == lm - 1:
+            lm = arr[l]
+        else:
+            return "NO"
+        l += 1
+ 
+    return "YES"
+ 
+def main():
     t = int(input())
     for _ in range(t):
-        n = int(input())
-        a = list(map(int, input().split()))
- 
-        occupied = set()
-        valid = True
-    
-        for seat in a:
-            if occupied:
-                if seat - 1 not in occupied and seat + 1 not in occupied:
-                    valid = False
-                    break
-    
-            occupied.add(seat)
-    
-        print("YES" if valid else "NO")
+        print(solve())
  
 if __name__ == "__main__":
     main()
