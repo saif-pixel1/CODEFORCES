@@ -1,0 +1,14 @@
+import sys
+ 
+input = sys.stdin.readline
+def solve():
+    n = int(input())
+    if n & 1 == 0:
+        return "Mahmoud"
+    else:
+        return "Ehab"
+def main():
+    print(solve())
+ 
+if __name__ == "__main__":
+    main()
