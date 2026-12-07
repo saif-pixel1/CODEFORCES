@@ -1,0 +1,22 @@
+import sys
+ 
+input = sys.stdin.readline
+ 
+def solve():
+    n = int(input())
+    s = input().strip()
+    l = 1 ; c = 1
+    while l<n:
+        if s[l] == s[0]:
+            l+=1
+            c+=1
+        else:
+            break
+    return c       
+def main():
+    t = int(input())
+    for _ in range(t):
+        print(solve())
+ 
+if __name__ == "__main__":
+    main()
