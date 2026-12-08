@@ -1,0 +1,30 @@
+import sys
+ 
+input = sys.stdin.readline
+ 
+def main():
+    line = input().strip()
+    if not line:
+        return
+    t = int(line)
+ 
+    out = []
+    for _ in range(t):
+        n, a, b = map(int, input().split())
+ 
+        if b <= a:
+            ans = n * a
+        else:
+            k = min(n, b - a)
+            promo_profit = k * (2 * b - k + 1) // 2
+            usual_profit = (n - k) * a
+            ans = promo_profit + usual_profit
+ 
+        out.append(str(ans))
+ 
+    sys.stdout.write("
+".join(out) + "
+")
+ 
+if __name__ == "__main__":
+    main()
