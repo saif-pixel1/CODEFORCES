@@ -1,0 +1,27 @@
+import sys
+ 
+input = sys.stdin.readline
+ 
+def solve():
+    n = int(input())
+    arr = list(map(int, input().split()))
+    
+    w_min = float('inf')
+    for x in arr:
+        if x % 3 != 2 and x < w_min:
+            w_min = x
+            
+    return "-1" if w_min == float('inf') else str(w_min)
+ 
+def main():
+    line = input().strip()
+    if not line:
+        return
+    t = int(line)
+    out = [solve() for _ in range(t)]
+    sys.stdout.write("
+".join(out) + "
+")
+ 
+if __name__ == "__main__":
+    main()
