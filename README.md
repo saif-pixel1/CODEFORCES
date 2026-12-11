@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 51 | 23 |
+| 52 | 23 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (9)
+- [Uncategorized](#uncategorized) (10)
 - [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (12)
@@ -57,6 +57,7 @@
 | 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.7](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2290/A%20-%20Three%20Piles/solution.txt) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.txt) |
+| 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2295/E%20-%20Division%20Path/solution.txt) |
 
 ### binary search
 
