@@ -1,0 +1,63 @@
+import sys
+ 
+def solve():
+    data = sys.stdin.read().split()
+    if not data:
+        return
+ 
+    t = int(data[0])
+    idx = 1
+    out = []
+ 
+    tc = 0
+    while tc < t:
+        n = int(data[idx])
+        idx += 1
+ 
+        pts = []
+        mx = my = 0
+        i = 0
+        while i < n:
+            x = int(data[idx])
+            y = int(data[idx + 1])
+            idx += 2
+            pts.append((x, y))
+            if x > mx: mx = x
+            if y > my: my = y
+            i += 1
+ 
+        cols = my + 2
+        dp = [0] * ((mx + 2) * cols)
+ 
+        i = 0
+        while i < n:
+            x, y = pts[i]
+            dp[x * cols + y] += 1
+            i += 1
+ 
+        ans = 0
+        x = mx
+        while x >= 1:
+            row = x * cols
+            nxt_row = (x + 1) * cols
+            y = my
+            while y >= 1:
+                pos = row + y
+                best = dp[nxt_row + y]
+                if dp[pos + 1] > best:
+                    best = dp[pos + 1]
+                dp[pos] += best
+                if dp[pos] > ans:
+                    ans = dp[pos]
+                y -= 1
+            x -= 1
+ 
+        out.append(str(ans))
+        tc += 1
+ 
+    sys.stdout.write("
+".join(out) + "
+")
+ 
+if __name__ == "__main__":
+    solve()
