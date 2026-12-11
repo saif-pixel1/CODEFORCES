@@ -1,0 +1,48 @@
+import sys
+ 
+def solve():
+    data = sys.stdin.read().split()
+    if not data:
+        return
+ 
+    t = int(data[0])
+    idx = 1
+    out = []
+ 
+    for _ in range(t):
+        n = int(data[idx])
+        x = int(data[idx + 1])
+        idx += 2
+ 
+        ans = []
+        prev = 0
+        possible = True
+ 
+        for i in range(n):
+            a = int(data[idx + i])
+ 
+            # Candidates sorted in ascending order of value
+            cands = [(a, '-'), (a + x, '+'), (a * x, '*')]
+            cands.sort(key=lambda item: item[0])
+ 
+            chosen = None
+            for val, op in cands:
+                if val >= prev:
+                    prev = val
+                    chosen = op
+                    break
+ 
+            if chosen is None:
+                possible = False
+                break
+            ans.append(chosen)
+ 
+        idx += n
+        out.append("".join(ans) if possible else "-1")
+ 
+    sys.stdout.write("
+".join(out) + "
+")
+ 
+if __name__ == "__main__":
+    solve()
