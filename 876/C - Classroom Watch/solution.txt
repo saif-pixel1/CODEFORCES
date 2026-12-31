@@ -1,0 +1,29 @@
+import sys
+input = sys.stdin.readline
+def root_sum(n):
+    s = 0
+    while n>0:
+        s += n%10
+        n = n //10
+    return s
+def solve():
+    x = int(input())
+    if x == 1:
+        print(0)
+        return
+    c = 0; y = 1
+    y = max(1,x-90)
+    rt = []
+    while y <= x:
+        if x == y + root_sum(y):
+            rt.append(y)
+        y += 1
+    print(len(rt))
+    for i in rt:
+        print(i)
+def main():
+    solve()
+ 
+if __name__ == "__main__":
+    main()
+ 
