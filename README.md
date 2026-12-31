@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 53 | 23 |
+| 54 | 25 |
 
 ---
 
@@ -14,22 +14,24 @@
 
 - [*special](#special) (1)
 - [Uncategorized](#uncategorized) (11)
-- [binary search](#binary-search) (2)
+- [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (3)
-- [brute force](#brute-force) (12)
+- [brute force](#brute-force) (13)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (4)
 - [data structures](#data-structures) (2)
 - [dp](#dp) (1)
 - [dsu](#dsu) (1)
+- [expression parsing](#expression-parsing) (1)
 - [games](#games) (2)
 - [geometry](#geometry) (2)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (10)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (10)
-- [math](#math) (12)
+- [math](#math) (13)
 - [number theory](#number-theory) (3)
+- [schedules](#schedules) (1)
 - [sortings](#sortings) (4)
 - [strings](#strings) (8)
 - [ternary search](#ternary-search) (2)
@@ -66,6 +68,7 @@
 |---|---------|------------|----------|
 | 1978B | [New Bakery](https://codeforces.com/contest/1978/problem/B) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1978/B%20-%20New%20Bakery/solution.txt) |
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1996/A%20-%20Legs/solution.txt) |
+| 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 900 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.txt) |
 
 ### bitmasks
 
@@ -90,6 +93,7 @@
 | 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.txt) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [Python 3](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.py) |
 | 2148A | [Sublime Sequence](https://codeforces.com/contest/2148/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2148/A%20-%20Sublime%20Sequence/solution.txt) |
+| 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 900 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.txt) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.txt) |
 
 ### combinatorics
@@ -125,6 +129,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1620A | [Equal or Not Equal](https://codeforces.com/contest/1620/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1620/A%20-%20Equal%20or%20Not%20Equal/solution.txt) |
+
+### expression parsing
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 900 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.txt) |
 
 ### games
 
@@ -196,6 +206,7 @@
 | 1978B | [New Bakery](https://codeforces.com/contest/1978/problem/B) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1978/B%20-%20New%20Bakery/solution.txt) |
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1996/A%20-%20Legs/solution.txt) |
 | 2148A | [Sublime Sequence](https://codeforces.com/contest/2148/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2148/A%20-%20Sublime%20Sequence/solution.txt) |
+| 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 900 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.txt) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.txt) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2290/A%20-%20Three%20Piles/solution.txt) |
 
@@ -206,6 +217,12 @@
 | 630A | [Again Twenty Five!](https://codeforces.com/contest/630/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/630/A%20-%20Again%20Twenty%20Five!/solution.txt) |
 | 755A | [PolandBall and Hypothesis](https://codeforces.com/contest/755/problem/A) | 800 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/755/A%20-%20PolandBall%20and%20Hypothesis/solution.txt) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [Python 3](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.py) |
+
+### schedules
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 900 | [PyPy 3-64](https://github.com/saif-pixel1/CODEFORCES/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.txt) |
 
 ### sortings
 
