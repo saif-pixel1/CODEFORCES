@@ -1,0 +1,28 @@
+import sys
+ 
+input = sys.stdin.readline
+ 
+def root_sum(n):
+    s = 0 
+    while n>0:
+        s += n%10
+        n = n//10
+    return s
+ 
+def solve():
+    x = int(input())
+    count = 0 ; y = x;
+    while y<=x+101:
+        
+        if x == y - root_sum(y):
+            count+=1
+        y+=1
+    return count 
+def main():
+    
+    t = int(input())
+    for _ in range(t):
+        print(solve())
+ 
+if __name__ == "__main__":
+    main()
