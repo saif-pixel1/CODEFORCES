@@ -1,0 +1,24 @@
+import sys
+ 
+input = sys.stdin.readline
+def solve():
+    n = int(input())
+    s = input().strip()
+    res = []; c = 0
+    for i in s:
+        if len(res)&1 and res[-1] == i:
+            c+=1
+        else:
+            res.append(i)
+    if len(res)&1:
+        #odd
+        res.pop()
+        c += 1
+    print(c)
+    print("".join(res))
+    return
+def main():
+    solve()
+ 
+if __name__ == "__main__":
+    main()
